@@ -1,1 +1,2 @@
 "Content for module B" 
+"Improved content for moduleB" 
