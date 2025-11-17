@@ -1,1 +1,2 @@
 "Content for module A" 
+"Some new changes to moduleA" 
